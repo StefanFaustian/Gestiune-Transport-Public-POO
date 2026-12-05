@@ -1,9 +1,9 @@
 cmake_minimum_required(VERSION 4.1)
-project(Tema2)
+project(GestiuneTransportPublic)
 
 set(CMAKE_CXX_STANDARD 14)
 
-add_executable(Tema2
+add_executable(GestiuneTransportPublic
         main.cpp
         Autobuz.h
         Tramvai.h
